@@ -1,0 +1,1 @@
+# openAi_daily_planner_project
